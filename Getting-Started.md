@@ -13,7 +13,7 @@
   * Dnsapi.lib
 
 * Other Requirements:
-  * [GameServer (3.2) resources](https://mega.nz/file/rZ0AiBoZ#4u30e6utHqvLautvdAaNOuQMZREjmc-KYJASiFzeD0I) or [GameServer (3.3) resources] (https://git.crepe.moe/grasscutters/Grasscutter_Resources) **(\**)**
+  * [GameServer (3.2) resources](https://mega.nz/file/rZ0AiBoZ#4u30e6utHqvLautvdAaNOuQMZREjmc-KYJASiFzeD0I) or [GameServer (3.3) resources](https://git.crepe.moe/grasscutters/Grasscutter_Resources) **(\**)**
 
 ***
 
